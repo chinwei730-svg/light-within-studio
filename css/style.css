@@ -1448,6 +1448,8 @@ body {
 .sched-day.is-full .sched-num,
 .sched-day.is-full .sched-tag { font-weight: 700; }
 .sched-swatch.is-full { box-shadow: inset 0 0 0 1.5px #D9534F; }
+.sched-day.is-holiday, .sched-swatch.is-holiday { background: #E4E1DA; border-color: #B5AFA3; color: #5F5A50; }
+.sched-swatch.is-holiday { box-shadow: inset 0 0 0 1.5px #B5AFA3; }
 
 .sched-note {
     text-align: center;
