@@ -1382,6 +1382,9 @@ body {
 }
 
 .sched-legend li { display: flex; align-items: center; gap: 0.5rem; }
+.sched-legend-adv-label { display: inline; }
+.sched-legend-adv-name,
+.sched-legend-adv-note { display: inline; }
 
 .sched-swatch {
     width: 16px;
@@ -1437,12 +1440,10 @@ body {
 .sched-tag { font-size: 0.65rem; text-align: center; word-break: keep-all; }
 
 .sched-day.is-trial, .sched-swatch.is-trial { background: #C9A961; border-color: #C9A961; color: #FFFFFF; }
-.sched-day.is-tycu,  .sched-swatch.is-tycu  { background: #5E8C8A; border-color: #5E8C8A; color: #FFFFFF; }
 .sched-day.is-adv,   .sched-swatch.is-adv   { background: #7A5C8E; border-color: #7A5C8E; color: #FFFFFF; }
 .sched-day.is-knu,   .sched-swatch.is-knu   { background: #C77B5B; border-color: #C77B5B; color: #FFFFFF; }
 .sched-day.is-full,  .sched-swatch.is-full  { background: #FBE9E6; border-color: #D9534F; color: #C0392B; }
 .sched-day.is-trial .sched-num,
-.sched-day.is-tycu .sched-num,
 .sched-day.is-adv .sched-num,
 .sched-day.is-knu .sched-num { font-weight: 700; }
 .sched-day.is-full .sched-num { font-weight: 700; }
@@ -1469,6 +1470,17 @@ body {
 @media (max-width: 480px) {
     .sched-months { grid-template-columns: 1fr; }
     .sched-day { min-height: 56px; }
+    .sched-legend-adv-label {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        line-height: 1.35;
+    }
+    .sched-legend-adv-name,
+    .sched-legend-adv-note {
+        display: block;
+        white-space: nowrap;
+    }
 }
 
 /* ============================================================
