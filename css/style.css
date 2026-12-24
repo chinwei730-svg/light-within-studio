@@ -1601,6 +1601,14 @@ body {
     margin-bottom: 0.7rem;
 }
 
+.collab-page .collab-offer-photos {
+    margin-top: 2rem;
+}
+
+.collab-page .collab-offer-photos .work-item .course-media {
+    margin-bottom: 0;
+}
+
 .collab-page .collab-facts {
     list-style: none;
     max-width: 34em;
@@ -1889,6 +1897,14 @@ body {
 
     .collab-page .collab-facts {
         padding: 0 0.25rem;
+    }
+
+    .collab-page .collab-offer-photos {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+        max-width: 360px;
+        margin-left: auto;
+        margin-right: auto;
     }
 }
 
