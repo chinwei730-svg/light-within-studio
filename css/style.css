@@ -1521,6 +1521,126 @@ body {
     color: #5A5A5A;
 }
 
+/* 企業合作頁：說明區塊只作用在 corporate.html（body.collab-page） */
+.collab-page .collab-hero .section-subtitle { margin-bottom: 1.2rem; }
+
+.collab-page .collab-hero-lead {
+    max-width: 640px;
+    margin: 0 auto 1.4rem;
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: #3E3E3E;
+    letter-spacing: 1px;
+    line-height: 1.7;
+}
+
+.collab-page .collab-hero-lede {
+    padding-bottom: 1.4rem;
+}
+
+.collab-page .collab-hero-invite {
+    max-width: 640px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+    color: #8B7355;
+    letter-spacing: 1px;
+    line-height: 2;
+}
+
+.collab-page .collab-block {
+    padding: 80px 20px;
+    background: #FFFFFF;
+}
+
+.collab-page .collab-block.alt {
+    background: #FAF9F6;
+}
+
+.collab-page .collab-copy {
+    max-width: 680px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.collab-page .collab-copy h2,
+.collab-page .collab-list h2,
+.collab-page .collab-cta h2 {
+    font-size: 1.9rem;
+    font-weight: 400;
+    color: #3E3E3E;
+    letter-spacing: 1.5px;
+    margin-bottom: 0.4rem;
+}
+
+.collab-page .collab-copy h2::after,
+.collab-page .collab-list h2::after,
+.collab-page .collab-cta h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #C9A961, transparent);
+    margin: 1.2rem auto 2rem;
+}
+
+.collab-page .collab-copy p,
+.collab-page .collab-hero-lede {
+    text-wrap: pretty;
+}
+
+.collab-page .collab-copy p {
+    color: #5A5A5A;
+    line-height: 2;
+}
+
+.collab-page .collab-offer-title {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #3E3E3E;
+    letter-spacing: 1px;
+    margin-bottom: 0.7rem;
+}
+
+.collab-page .collab-facts {
+    list-style: none;
+    max-width: 34em;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.collab-page .collab-facts li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    margin-bottom: 0.85rem;
+    color: #5A5A5A;
+    line-height: 2;
+}
+
+.collab-page .collab-fact-label {
+    white-space: nowrap;
+}
+
+.collab-page .collab-fact-value {
+    min-width: 0;
+}
+
+.collab-page .collab-list {
+    background: #FAF9F6;
+}
+
+.collab-page .collab-list .collab-copy {
+    margin-bottom: 2.4rem;
+}
+
+.collab-page .collab-cta h2 {
+    margin-bottom: 0.4rem;
+}
+
+.collab-page .collab-cta p {
+    max-width: 640px;
+}
+
 .collab-list {
     padding: 70px 20px 90px;
     background: #FFFFFF;
@@ -1737,6 +1857,39 @@ body {
 @media (max-width: 768px) {
     .corporate, .collab-cta { padding: 70px 20px; }
     .album-hero h1 { font-size: 1.8rem; }
+
+    .collab-page .br-pc { display: none; }
+
+    .collab-page .collab-hero-lead {
+        font-size: 1.2rem;
+        padding: 0 0.4rem;
+    }
+
+    .collab-page .collab-hero-lede,
+    .collab-page .collab-copy p {
+        text-align: left;
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+
+    .collab-page .collab-cta p {
+        padding-left: 0.25rem;
+        padding-right: 0.25rem;
+    }
+
+    .collab-page .collab-hero-invite { padding-bottom: 40px; }
+
+    .collab-page .collab-block { padding: 60px 20px; }
+
+    .collab-page .collab-copy h2,
+    .collab-page .collab-list h2,
+    .collab-page .collab-cta h2 {
+        font-size: 1.5rem;
+    }
+
+    .collab-page .collab-facts {
+        padding: 0 0.25rem;
+    }
 }
 
 @media (max-width: 600px) {
